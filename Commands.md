@@ -21,6 +21,17 @@
 |fb| none | Sends chat of current facebook group | Regular+ |
 |rules| none | Sends chat of room rules | Regular+|
 |dclookup | none or user| if none and is staff will readd to previous waitlist position. If user will send chat of when last disconnected and readd to previous waitlist position | Bouncer+
-
+|stats| none | Sends chat of when bot first launched, total votes it has seen, avg woots per song. | Bouncer+|
+|status| none | Sends chat of when bot first launched, and all relevant info about which features are enabled / disabled | Bouncer+|
+|sync| none | Synchronizes the stored vote data of bot with current session. | Manager+ | 
 ###Note unless otherwise specified superusers ( currently Debs and all of thedark1337's accounts on plug has access to all commands regardless of rank.###
 ###Note 2  All commands have a timeout of 20 seconds unless co host or above or superuser.###
+###Note 3   All commands that don't have parameters CAN be chained together. ex: !about !fb !afks would all send together in one message.###
+
+
+##Example with parameters##
+
+If you want to chain non parameter commands with parameter ones do !command  !command parameter
+ex: !stats !toggle history
+If it is user it would be !command @user or !command user  ie: !voteratio @thedark1337 or !voteratio thedark1337.
+If it is other parameters it'd be !command parameter. ie: !toggle history or !toggle urban. If it is kick it would be !kick @user time reason: reason.  (reason being the reason why kicked and time being for how many minutes kicked.) Note unless it doesn't say or you can't chain the parameters. 
