@@ -33,5 +33,9 @@
 
 If you want to chain non parameter commands with parameter ones do !command  !command parameter
 ex: !stats !toggle history
+
 If it is user it would be !command @user or !command user  ie: !voteratio @thedark1337 or !voteratio thedark1337.
-If it is other parameters it'd be !command parameter. ie: !toggle history or !toggle urban. If it is kick it would be !kick @user time reason: reason.  (reason being the reason why kicked and time being for how many minutes kicked.) Note unless it doesn't say or you can't chain the parameters. 
+
+If it is other parameters it'd be !command parameter. ie: !toggle history or !toggle urban. 
+
+If it is kick it would be !kick @user time reason: reason.  (reason being the reason why kicked and time being for how many minutes kicked.) Note unless it doesn't say or you can't chain the parameters. 
