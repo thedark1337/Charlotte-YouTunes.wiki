@@ -24,8 +24,8 @@
 |stats| none | Sends chat of when bot first launched, total votes it has seen, avg woots per song. | Bouncer+|
 |status| none | Sends chat of when bot first launched, and all relevant info about which features are enabled / disabled | Bouncer+|
 |sync| none | Synchronizes the stored vote data of bot with current session. | Manager+ | 
-###Note unless otherwise specified superusers ( currently Debs and all of thedark1337's accounts on plug has access to all commands regardless of rank.###
-###Note 2  All commands have a timeout of 20 seconds unless co host or above or superuser.###
+###Note unless otherwise specified any user delegated by Debs and thedark1337 on plug has access to all commands regardless of rank.###
+###Note 2  All commands have a timeout of 20 seconds unless co host or above or as delegated by Debs and thedark1337.###
 ###Note 3   All commands that don't have parameters CAN be chained together. ex: !about !fb !afks would all send together in one message.###
 
 
