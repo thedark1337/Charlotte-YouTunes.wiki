@@ -23,7 +23,10 @@
 |dclookup | none or user| if none and is staff will readd to previous waitlist position. If user will send chat of when last disconnected and readd to previous waitlist position | Bouncer+
 |stats| none | Sends chat of when bot first launched, total votes it has seen, avg woots per song. | Bouncer+|
 |status| none | Sends chat of when bot first launched, and all relevant info about which features are enabled / disabled | Bouncer+|
-|sync| none | Synchronizes the stored vote data of bot with current session. | Manager+ | 
+|sync| none | Synchronizes the stored vote data of bot with current session. | Manager+ |
+|reward| user | Rewards a user with a randomly selected reward | Regular+ |
+|punish| user | Punishes a user with a randomly selected punishment | RDJ+ |
+ 
 ###Note 1 All commands will start with ! ###
 ###Note 2 unless otherwise specified any user delegated by Debs and thedark1337 on plug has access to all commands regardless of rank.###
 ###Note 3  All commands have a timeout of 20 seconds unless co host or above or as delegated by Debs and thedark1337.###
