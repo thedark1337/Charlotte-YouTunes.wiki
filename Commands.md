@@ -1,0 +1,26 @@
+|Command|Parameters|Function|Permission|
+|-------|-----------------|--------|----------|
+|Move|user,position| Moves specified user to position| Bouncer+|
+|Ping|none|Bot responds with Pong! to indicate if bot can see their chat|Regular+|
+|dj| user or none | Grabs User's points, fans, and id| Bouncer+|
+|ui| user | grabs user's data that bot has seen since they first joined room. | Manager+|
+|about| none | sends chat of who created/ modified the bot| Regular+|
+|checkglobals|  update or purge or none | If update, updates bot's stored data with current session. If purge clears all data of users with less than 5 woots stored. If none sends chat of how many users bot has seen , first time launched, and size of file| Manager+|
+|purge| none | resets current session data | Manager+|
+|cdelete| user or all or gray | If user either deletes or disables deleting of that user's chat. If all deletes ALL chat. If gray deletes all gray chat | Manager+|
+|toggle| debug or history or urban or welcome or forceskip |  If debug disables command listener and logs data instead. WARNING: DO NOT USE (permission must be co host and above to use). If history enables or disables the history skip. If urban enables or disables the Urban Dictionary search. If welcome enables or disables the user join / leave messages. If forceskip enables or disables the forceskipping of songs when they end. NOTE extremely buggy and might skip middle of song.| Manager+|
+|reload| none or nosave or commands | If none reloads the bot file. If nosave refreshes the browser bot is running on. If Commands reloads the commands file. | Manager+|
+|die| none | Disables the bot and renders all functions useless. | CoHost+ |
+|staff| none | Mentions all staff in room regardless of afk | Regular+ |
+|activestaff| none | Mentions all staff in room that are not afk ( have talked in the previous 20 minutes) | Regular+ |
+|voteratio| user | Sends chat of user's woot/meh ratio and how many times they've wooted / mehed | Bouncer+ |
+|afks| none | Sends chat of all afk dj's in waitlist (have not talked in the previous 20 minutes) | Bouncer+|
+|allafks| none | Sends chat of all afk dj's in room | Bouncer+ |
+|cancel| none | Cancels the 7 minute time skip for current song | Bouncer+ |
+|kick| user, time, reason | If no time specified bans user for an hour. If no reason , reason will be blank. If time specified bans user for that amount of time. | Bouncer+ | 
+|fb| none | Sends chat of current facebook group | Regular+ |
+|rules| none | Sends chat of room rules | Regular+|
+|dclookup | none or user| if none and is staff will readd to previous waitlist position. If user will send chat of when last disconnected and readd to previous waitlist position | Bouncer+
+
+###Note unless otherwise specified superusers ( currently Debs and all of thedark1337's accounts on plug has access to all commands regardless of rank.###
+###Note 2  All commands have a timeout of 20 seconds unless co host or above or superuser.###
