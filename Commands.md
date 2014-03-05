@@ -17,7 +17,7 @@
 |afks| none | Sends chat of all afk dj's in waitlist (have not talked in the previous 20 minutes) | Bouncer+|
 |allafks| none | Sends chat of all afk dj's in room | Bouncer+ |
 |cancel| none | Cancels the 7 minute time skip for current song | Bouncer+ |
-|kick| user, time, reason | If no time specified bans user for an hour. If no reason , reason will be blank. If time specified bans user for that amount of time. | Bouncer+ | 
+|kick| user, time,  | If no time specified bans user for an hour. If time is 1 or 60 will ban for hour. If time is -1 permanent ban. If time is 24 or 1440 bans for one day. | Bouncer+ | 
 |fb| none | Sends chat of current facebook group | Regular+ |
 |rules| none | Sends chat of room rules | Regular+|
 |dclookup | none or user| if none and is staff will readd to previous waitlist position. If user will send chat of when last disconnected and readd to previous waitlist position | Bouncer+
