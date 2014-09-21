@@ -25,6 +25,7 @@
 |status| none | Sends chat of when bot first launched, and all relevant info about which features are enabled / disabled | Bouncer+|
 |sync| none | Synchronizes the stored vote data of bot with current session. | Manager+ |
 |reward| user | Rewards a user with a randomly selected reward | Regular+ |
+|bonus| none | Gives a user a bonus for playing a good song | Regular+ |
 |punish| user | Punishes a user with a randomly selected punishment | RDJ+ |
  
 ###Note 1 All commands will start with ! ###
