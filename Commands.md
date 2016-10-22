@@ -1,3 +1,5 @@
+## This list is very outdated! (A lot of stuff didn't get reimplemented yet)
+
 |Command|Parameters|Function|Permission|
 |-------|-----------------|--------|----------|
 |Move|user,position| Moves specified user to position| Bouncer+|
