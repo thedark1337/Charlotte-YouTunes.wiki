@@ -2,7 +2,6 @@
 |-------|-----------------|--------|----------|
 |Move|user,position| Moves specified user to position| Bouncer+|
 |Ping|none|Bot responds with Pong! to indicate if bot can see their chat|Regular+|
-|dj| user or none | Grabs User's points, fans, and id| Bouncer+|
 |ui| user | grabs user's data that bot has seen since they first joined room. | Manager+|
 |about| none | sends chat of who created/ modified the bot| Regular+|
 |checkglobals|  update or purge or none | If update, updates bot's stored data with current session. If purge clears all data of users with less than 5 woots stored. If none sends chat of how many users bot has seen , first time launched, and size of file| Manager+|
